@@ -1,0 +1,1 @@
+apt updateapt install gitgit clone https://github.com/rixon-cochi/hacking-tool.gitcd hacking-toolbash install.shbash tools.sh
